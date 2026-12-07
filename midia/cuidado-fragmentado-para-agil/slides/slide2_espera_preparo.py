@@ -45,11 +45,6 @@ segbar(YH, BH, [
     (340, 360, AI700, 'Ex', ON_AI, True, 16), (360, 436, WAIT, 'retorno', INK, False, 20),
     (436, 452, AI700, 'Ca', ON_AI, True, 16), (452, 496, WAIT, 'anestesista', INK, False, 20),
     (496, 516, AI700, 'A', ON_AI, True, 16), (516, 580, WAIT, 'cirurgia', INK, False, 20)], outline=LINE_STRONG)
-# fusão com o slide 1: quando o anestesista conhece Maria (hoje)
-yb = YH + BH / 2 + 18
-d.line([P(XW, yb), P(X1, yb)], fill=CHA700, width=int(2.5 * S))
-for x in (XW, X1): d.line([P(x, yb - 7), P(x, yb)], fill=CHA700, width=int(2.5 * S))
-c.text((XW - 16, yb), 'o anestesista conhece Maria 1 semana antes', 24, CHA700, True, 'rm')
 
 # ---------- E se: tempo de preparação ----------
 c.header(400, 'circle-check', 'E se', AI700, 'tempo de preparação', '')
@@ -62,12 +57,6 @@ segbar(YE, BH, [
 YP = YE + BH / 2 + 26
 d.rounded_rectangle([P(X0, YP - 14), P(X1, YP + 14)], radius=int(2 * S), fill=AI100)
 c.text((X0 + 16, YP), 'Maria se prepara: caminhar, nutrição, orientação', 18, AI700, True)
-# fusão com o slide 1: quando o anestesista conhece Maria (e se)
-ya = YP + 14 + 26
-xa = xm(250)                                   # do primeiro contato (risco e plano com Maria)
-d.line([P(X0, ya), P(xa, ya)], fill=AI700, width=int(2.5 * S))
-for x in (X0, xa): d.line([P(x, ya - 7), P(x, ya)], fill=AI700, width=int(2.5 * S))
-c.text((xa + 16, ya), 'o anestesista conhece Maria na indicação', 24, AI700, True)
 
 # ---------- Eixo comum ----------
 d.line([P(X0, 615), P(X1, 615)], fill=LINE_STRONG, width=int(1.5 * S))
