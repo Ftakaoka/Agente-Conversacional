@@ -49,7 +49,7 @@ class Canvas:
             d.line([P(k, 0), P(k, h)], fill=stripe, width=int(1 * S)); k += 10
         self.text((60, 38), eyebrow, 14, blend(ON_KON, 0.82, AI900), True)
         self.text((60, 82), title, 40, ON_KON, True)
-        self.text((60, 128), subtitle, sub_sz, blend(ON_KON, 0.92, AI900))
+        if subtitle: self.text((60, 128), subtitle, sub_sz, blend(ON_KON, 0.92, AI900))
 
     def icon(self, name, x, y, col, size=24):
         """Ícones Lucide (traço 2px) desenhados na grade 24x24: hourglass, circle-check."""
